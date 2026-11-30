@@ -1,6 +1,6 @@
 {
-  "generado": "2026-11-30T09:52:50.986618+00:00",
-  "total": 24,
+  "generado": "2026-11-30T23:24:58.902931+00:00",
+  "total": 25,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -360,6 +360,21 @@
       "Lugar": "",
       "Inicio inscripción": "25/11/2026",
       "Fin inscripción": "09/12/2026",
+      "Horas": "30"
+    },
+    {
+      "Código": "274132PR012",
+      "Título": "FORMACIÓN PARA COORDINADORES Y COORDINADORAS DEL PLAN DE SALUD LABORAL Y PREVENCIÓN DE RIESGOS LABORALES",
+      "CEP": "CEP Lora del Río",
+      "Modalidad": "Otros",
+      "Dirigido a": "Internivelar",
+      "Inicio": "12/01/2027",
+      "Fin": "10/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132PR012/",
+      "Lugar": "Aula Virtual de Formación del Profesorado",
+      "Inicio inscripción": "30/11/2026",
+      "Fin inscripción": "11/12/2026",
       "Horas": "30"
     }
   ]

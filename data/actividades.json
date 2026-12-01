@@ -1,6 +1,6 @@
 {
-  "generado": "2026-11-30T23:24:58.902931+00:00",
-  "total": 25,
+  "generado": "2026-12-01T16:07:19.480700+00:00",
+  "total": 27,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -243,6 +243,21 @@
       "Horas": "9"
     },
     {
+      "Código": "274127PRI012",
+      "Título": "PENTAMANÍA, DEL GR. ¿¿¿¿¿ /PÉNTE/ 'CINCO' Y -MANÍA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "05/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI012/",
+      "Lugar": "CEIP SAN ISIDORO",
+      "Inicio inscripción": "02/12/2026",
+      "Fin inscripción": "12/12/2026",
+      "Horas": "9"
+    },
+    {
       "Código": "274127PRI024",
       "Título": "DRAMA FOR SCIENCE TEACHERS IN BILINGUAL CONTEXTS",
       "CEP": "CEP Sevilla",
@@ -346,6 +361,21 @@
       "Inicio inscripción": "26/11/2026",
       "Fin inscripción": "10/12/2026",
       "Horas": "30"
+    },
+    {
+      "Código": "274131GE011",
+      "Título": "RECURSOS PARA LA CONVIVENCIA: LA MEDIACIÓN ESCOLAR",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "13/01/2027",
+      "Fin": "27/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE011/",
+      "Lugar": "IES Francisco Rivero",
+      "Inicio inscripción": "01/12/2026",
+      "Fin inscripción": "21/12/2026",
+      "Horas": "9"
     },
     {
       "Código": "279931CI437",

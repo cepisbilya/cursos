@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-02T13:53:18.991482+00:00",
-  "total": 26,
+  "generado": "2026-12-03T16:35:02.894609+00:00",
+  "total": 27,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -286,6 +286,21 @@
       "Inicio inscripción": "17/11/2026",
       "Fin inscripción": "10/12/2026",
       "Horas": "40"
+    },
+    {
+      "Código": "279927KPF576",
+      "Título": "576. COMPETENCIA LECTORA NIVEL INICIACIÓN SECUNDARIA Y CFGB",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "11/01/2027",
+      "Fin": "26/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279927KPF576/",
+      "Lugar": "",
+      "Inicio inscripción": "03/12/2026",
+      "Fin inscripción": "16/12/2026",
+      "Horas": "30"
     },
     {
       "Código": "274128ACT004",

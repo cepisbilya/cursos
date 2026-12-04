@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-03T16:35:02.894609+00:00",
-  "total": 27,
+  "generado": "2026-12-04T09:10:51.591221+00:00",
+  "total": 28,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -57,10 +57,10 @@
       "Fin": "15/12/2026",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD006/",
-      "Lugar": "IES SAN JERÓNIMO",
-      "Inicio inscripción": "25/11/2026",
-      "Fin inscripción": "08/12/2026",
-      "Horas": "3"
+      "Lugar": "",
+      "Inicio inscripción": "",
+      "Fin inscripción": "",
+      "Horas": ""
     },
     {
       "Código": "274127AAD008",
@@ -318,21 +318,6 @@
       "Horas": "12"
     },
     {
-      "Código": "274130GE009",
-      "Título": "METODOLOGÍAS ACTIVAS EN EEOOII: GAMIFICACIÓN Y LUDIFICACIÓN, APRENDER EN MOVIMEINTO",
-      "CEP": "CEP Mairena del Alcor",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Inicio": "11/12/2026",
-      "Fin": "05/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130GE009/",
-      "Lugar": "",
-      "Inicio inscripción": "25/11/2026",
-      "Fin inscripción": "04/12/2026",
-      "Horas": "8"
-    },
-    {
       "Código": "279930KFP496",
       "Título": "PROYECTOS ERASMUS+ DE CORTA DURACIÓN KA122-VET 2027  (SECTOR FORMACIÓN PROFESIONAL).",
       "CEP": "CEP Mairena del Alcor",
@@ -378,6 +363,21 @@
       "Horas": "9"
     },
     {
+      "Código": "274131GE012",
+      "Título": "RUTA PRÁCTICA PARA LA GESTIÓN DE LA DIVERSIDAD EN SÉNECA",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Jornadas",
+      "Dirigido a": "Internivelar",
+      "Inicio": "21/01/2027",
+      "Fin": "21/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE012/",
+      "Lugar": "Aula Virtual del Profesorado",
+      "Inicio inscripción": "04/12/2026",
+      "Fin inscripción": "14/01/2027",
+      "Horas": "3"
+    },
+    {
       "Código": "279931CI437",
       "Título": "LA COORDINACIÓN DEL BIENESTAR Y PROTECCIÓN DEL ALUMNADO EN CENTROS DOCENTES DE ANDALUCÍA",
       "CEP": "CEP Lebrija",
@@ -406,6 +406,21 @@
       "Inicio inscripción": "30/11/2026",
       "Fin inscripción": "11/12/2026",
       "Horas": "30"
+    },
+    {
+      "Código": "279932KPI441",
+      "Título": "JORNADA DE FORMACIÓN CAMBRIDGE: CLIL METHODOLOGY AND PRACTICE",
+      "CEP": "CEP Lora del Río",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "14/01/2027",
+      "Fin": "04/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279932KPI441/",
+      "Lugar": "",
+      "Inicio inscripción": "04/12/2026",
+      "Fin inscripción": "15/12/2026",
+      "Horas": "8"
     }
   ]
 }

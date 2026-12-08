@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-08T07:43:52.547826+00:00",
-  "total": 28,
+  "generado": "2026-12-08T20:28:35.053392+00:00",
+  "total": 26,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -46,36 +46,6 @@
       "Inicio inscripción": "12/11/2026",
       "Fin inscripción": "14/12/2026",
       "Horas": "17"
-    },
-    {
-      "Código": "274127AAD006",
-      "Título": "ASESORAMIENTO EN IES SAN JERÓNIMO: ILUMINACIÓN Y SONIDO",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Otros",
-      "Dirigido a": "Educación secundaria obligatoria",
-      "Inicio": "15/12/2026",
-      "Fin": "15/12/2026",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD006/",
-      "Lugar": "IES SAN JERÓNIMO",
-      "Inicio inscripción": "25/11/2026",
-      "Fin inscripción": "08/12/2026",
-      "Horas": "3"
-    },
-    {
-      "Código": "274127AAD008",
-      "Título": "ACTIVIDADES FÍSICAS CON ACOMPAÑAMIENTO MUSICAL",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Educación secundaria obligatoria",
-      "Inicio": "19/01/2027",
-      "Fin": "09/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD008/",
-      "Lugar": "POR DETERMINAR",
-      "Inicio inscripción": "18/11/2026",
-      "Fin inscripción": "08/12/2026",
-      "Horas": "16"
     },
     {
       "Código": "274127AAD012",

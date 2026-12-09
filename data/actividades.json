@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-09T05:48:08.617946+00:00",
-  "total": 26,
+  "generado": "2026-12-09T21:01:19.606177+00:00",
+  "total": 29,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -108,6 +108,21 @@
       "Horas": "16"
     },
     {
+      "Código": "274127AFP006",
+      "Título": "DISEÑO, EVALUACIÓN Y APLICACIÓN DE SISTEMAS AUMENTATIVOS Y ALTERNATIVOS DE COMUNICACIÓN (SAAC) EN CONTEXTOS EDUCATIVOS Y TERAPÉUTICOS",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Inicio": "14/01/2027",
+      "Fin": "04/05/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP006/",
+      "Lugar": "IES MURILLO",
+      "Inicio inscripción": "03/12/2026",
+      "Fin inscripción": "23/12/2026",
+      "Horas": "20"
+    },
+    {
       "Código": "274127ALI006",
       "Título": "ENTRENAR EL PENSAMIENTO CRÍTICO, LA ATENCIÓN Y EL CUIDADO DEL ALUMNADO",
       "CEP": "CEP Sevilla",
@@ -198,6 +213,21 @@
       "Horas": "8"
     },
     {
+      "Código": "274127INF006",
+      "Título": "ATENCIÓN  AL ALUMNADO TEA EN EL AULA ORDINARIA EN EL CEIP BLAS INFANTE.",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "11/01/2027",
+      "Fin": "01/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF006/",
+      "Lugar": "AULA VIRTUAL  DE FORMACIÓN DEL PROFESORADO",
+      "Inicio inscripción": "09/12/2026",
+      "Fin inscripción": "21/12/2026",
+      "Horas": "9"
+    },
+    {
       "Código": "274127PER014",
       "Título": "CURSO DE PRIMEROS AUXILIOS Y MANEJO DEL DESFIBRILADOR EXTERNO",
       "CEP": "CEP Sevilla",
@@ -285,6 +315,21 @@
       "Lugar": "MAIRENA DEL ALJARAFE",
       "Inicio inscripción": "26/11/2026",
       "Fin inscripción": "21/12/2026",
+      "Horas": "12"
+    },
+    {
+      "Código": "274130AD002",
+      "Título": "CLAVES VISUALES Y TÉCNICAS DE ENSEÑANZA ESTRUCTURADA PARA EL ALUMNADO CON NECESIDADES EDUCATIVAS ESPECIALES",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "21/01/2027",
+      "Fin": "11/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130AD002/",
+      "Lugar": "Villa del Conocimiento y las Artes de Mairena del Alcor",
+      "Inicio inscripción": "09/12/2026",
+      "Fin inscripción": "14/01/2027",
       "Horas": "12"
     },
     {

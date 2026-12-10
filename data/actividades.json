@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-09T21:01:19.606177+00:00",
-  "total": 29,
+  "generado": "2026-12-10T09:40:04.113219+00:00",
+  "total": 25,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -78,36 +78,6 @@
       "Horas": "9"
     },
     {
-      "Código": "274127ACT026",
-      "Título": "SOPORTE VITAL BÁSICO Y MANEJO DEL DESFIBRILADOR PARA CENTROS EDUCATIVOS (IES). ZONA ASE",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Internivelar",
-      "Inicio": "13/01/2027",
-      "Fin": "27/01/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT026/",
-      "Lugar": "IES V Centenario",
-      "Inicio inscripción": "26/11/2026",
-      "Fin inscripción": "09/12/2026",
-      "Horas": "9"
-    },
-    {
-      "Código": "274127AFP002",
-      "Título": "ACONDICIONAMIENTO FÍSICO CON SOPORTE MUSICAL",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Inicio": "19/01/2027",
-      "Fin": "09/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP002/",
-      "Lugar": "POR DETERMINAR",
-      "Inicio inscripción": "18/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "16"
-    },
-    {
       "Código": "274127AFP006",
       "Título": "DISEÑO, EVALUACIÓN Y APLICACIÓN DE SISTEMAS AUMENTATIVOS Y ALTERNATIVOS DE COMUNICACIÓN (SAAC) EN CONTEXTOS EDUCATIVOS Y TERAPÉUTICOS",
       "CEP": "CEP Sevilla",
@@ -151,6 +121,21 @@
       "Inicio inscripción": "16/11/2026",
       "Fin inscripción": "16/12/2026",
       "Horas": "18"
+    },
+    {
+      "Código": "274127ARE008",
+      "Título": "MÁS ALLÁ DE LA TÉCNICA: SALUD Y PROTECCIÓN EN LA FORMACIÓN DE LA DANZA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Enseñanzas de regimen especial",
+      "Inicio": "19/01/2027",
+      "Fin": "11/05/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE008/",
+      "Lugar": "AVFP",
+      "Inicio inscripción": "10/12/2026",
+      "Fin inscripción": "22/12/2026",
+      "Horas": "12"
     },
     {
       "Código": "274127ARE012",
@@ -273,21 +258,6 @@
       "Horas": "10"
     },
     {
-      "Código": "279927KPF543",
-      "Título": "JEFATURA DE ESTUDIOS: ORGANIZACIÓN Y FUNCIONAMIENTO (CONSERVATORIOS)",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Equipos directivos",
-      "Inicio": "12/01/2027",
-      "Fin": "02/03/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279927KPF543/",
-      "Lugar": "",
-      "Inicio inscripción": "17/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "40"
-    },
-    {
       "Código": "279927KPF576",
       "Título": "576. COMPETENCIA LECTORA NIVEL INICIACIÓN SECUNDARIA Y CFGB",
       "CEP": "CEP Sevilla",
@@ -318,6 +288,21 @@
       "Horas": "12"
     },
     {
+      "Código": "279928KPF230",
+      "Título": "GESTIÓN ECONÓMICA PARA SECRETARÍAS",
+      "CEP": "CEP Castilleja de la Cuesta",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Equipos directivos",
+      "Inicio": "21/01/2027",
+      "Fin": "18/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279928KPF230/",
+      "Lugar": "",
+      "Inicio inscripción": "10/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "40"
+    },
+    {
       "Código": "274130AD002",
       "Título": "CLAVES VISUALES Y TÉCNICAS DE ENSEÑANZA ESTRUCTURADA PARA EL ALUMNADO CON NECESIDADES EDUCATIVAS ESPECIALES",
       "CEP": "CEP Mairena del Alcor",
@@ -331,36 +316,6 @@
       "Inicio inscripción": "09/12/2026",
       "Fin inscripción": "14/01/2027",
       "Horas": "12"
-    },
-    {
-      "Código": "279930KFP496",
-      "Título": "PROYECTOS ERASMUS+ DE CORTA DURACIÓN KA122-VET 2027  (SECTOR FORMACIÓN PROFESIONAL).",
-      "CEP": "CEP Mairena del Alcor",
-      "Modalidad": "Curso Semipresencial",
-      "Dirigido a": "Form. profesional y art. plast. y diseño",
-      "Inicio": "21/12/2026",
-      "Fin": "15/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279930KFP496/",
-      "Lugar": "",
-      "Inicio inscripción": "26/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "30"
-    },
-    {
-      "Código": "279930KPI546",
-      "Título": "PROYECTOS ERASMUS+ NO ACREDITADOS 2027 (SECTOR ESCOLAR Y ADULTOS)",
-      "CEP": "CEP Mairena del Alcor",
-      "Modalidad": "Curso Semipresencial",
-      "Dirigido a": "Internivelar",
-      "Inicio": "21/12/2026",
-      "Fin": "15/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279930KPI546/",
-      "Lugar": "",
-      "Inicio inscripción": "26/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "30"
     },
     {
       "Código": "274131GE011",
@@ -391,21 +346,6 @@
       "Inicio inscripción": "04/12/2026",
       "Fin inscripción": "14/01/2027",
       "Horas": "3"
-    },
-    {
-      "Código": "279931CI437",
-      "Título": "LA COORDINACIÓN DEL BIENESTAR Y PROTECCIÓN DEL ALUMNADO EN CENTROS DOCENTES DE ANDALUCÍA",
-      "CEP": "CEP Lebrija",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Otros",
-      "Inicio": "17/12/2026",
-      "Fin": "25/01/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279931CI437/",
-      "Lugar": "",
-      "Inicio inscripción": "25/11/2026",
-      "Fin inscripción": "09/12/2026",
-      "Horas": "30"
     },
     {
       "Código": "274132PR012",

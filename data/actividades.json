@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-10T09:40:04.113219+00:00",
+  "generado": "2026-12-11T03:30:00.242819+00:00",
   "total": 25,
   "actividades": [
     {
@@ -108,6 +108,21 @@
       "Horas": "12"
     },
     {
+      "Código": "274127ALI021",
+      "Título": "COEDUCAR PARA EL BIENESTAR",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "14/01/2027",
+      "Fin": "28/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ALI021/",
+      "Lugar": "Aula Virtual del Profesorado",
+      "Inicio inscripción": "10/12/2026",
+      "Fin inscripción": "07/01/2027",
+      "Horas": "9"
+    },
+    {
       "Código": "274127ARE002",
       "Título": "PEDAGOGÍA DEL INSTRUMENTO. ATENCIÓN PLENA, REGULACIÓN EMOCIONAL Y CONCIENCIA CORPORAL.",
       "CEP": "CEP Sevilla",
@@ -138,51 +153,6 @@
       "Horas": "12"
     },
     {
-      "Código": "274127ARE012",
-      "Título": "GUÍA PARA LA ENSEÑANZA DEL PIANO EN LOS PRIMEROS CURSOS: CREATIVIDAD, IMPROVISACIÓN Y MUSICALIDAD EN EL AULA",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Inicio": "26/01/2027",
-      "Fin": "27/01/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE012/",
-      "Lugar": "CPM FRANCISCO GUERRERO",
-      "Inicio inscripción": "23/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "8"
-    },
-    {
-      "Código": "274127ARE013",
-      "Título": "TÉCNICA DE VARÓN EN LA ENSEÑANZA DE LA DANZA CLÁSICA",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Inicio": "13/01/2027",
-      "Fin": "15/01/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE013/",
-      "Lugar": "CPD ANTONIO RUIZ SOLER",
-      "Inicio inscripción": "23/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "12"
-    },
-    {
-      "Código": "274127ARE024",
-      "Título": "HOJAS DE CÁLCULO, DATOS E IA PARA ENSEÑANZAS ARTÍSTICAS, EOI Y EPER",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Inicio": "15/01/2027",
-      "Fin": "05/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE024/",
-      "Lugar": "WEBEX",
-      "Inicio inscripción": "23/11/2026",
-      "Fin inscripción": "10/12/2026",
-      "Horas": "8"
-    },
-    {
       "Código": "274127ARE029",
       "Título": "ENCUENTRO PROVINCIAL DE PROFESORADO DE CUERDA FROTADA",
       "CEP": "CEP Sevilla",
@@ -194,7 +164,7 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE029/",
       "Lugar": "WEBEX",
       "Inicio inscripción": "23/11/2026",
-      "Fin inscripción": "10/12/2026",
+      "Fin inscripción": "17/12/2026",
       "Horas": "8"
     },
     {
@@ -211,6 +181,51 @@
       "Inicio inscripción": "09/12/2026",
       "Fin inscripción": "21/12/2026",
       "Horas": "9"
+    },
+    {
+      "Código": "274127INF017",
+      "Título": "ATENCIÓN AL ALUMNADO TEA EN EL AULA ORDINARIA CEIP ANÍBAL GONZÁLEZ",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "19/01/2027",
+      "Fin": "30/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF017/",
+      "Lugar": "CEIP ANÍBAL GONZÁLEZ",
+      "Inicio inscripción": "10/12/2026",
+      "Fin inscripción": "21/12/2026",
+      "Horas": "9"
+    },
+    {
+      "Código": "274127PER007",
+      "Título": "CURSO DE PRIMEROS AUXILIOS Y MANEJO DEL DESFIBRILADOR EXTERNO-EPER-ARE-EEOOII",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "21/01/2027",
+      "Fin": "27/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PER007/",
+      "Lugar": "CEP DE SEVILLA",
+      "Inicio inscripción": "10/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "8"
+    },
+    {
+      "Código": "274127PER009",
+      "Título": "USOS DEL PATRIMONIO COMO MEDIO DE DESARROLLO DE COMPETENCIAS EN EPER-EEOOII",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Educación Permanente",
+      "Inicio": "19/01/2027",
+      "Fin": "17/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PER009/",
+      "Lugar": "Lugares de interés patrimonial de Sevilla.",
+      "Inicio inscripción": "03/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "12"
     },
     {
       "Código": "274127PER014",
@@ -346,21 +361,6 @@
       "Inicio inscripción": "04/12/2026",
       "Fin inscripción": "14/01/2027",
       "Horas": "3"
-    },
-    {
-      "Código": "274132PR012",
-      "Título": "FORMACIÓN PARA COORDINADORES Y COORDINADORAS DEL PLAN DE SALUD LABORAL Y PREVENCIÓN DE RIESGOS LABORALES",
-      "CEP": "CEP Lora del Río",
-      "Modalidad": "Otros",
-      "Dirigido a": "Internivelar",
-      "Inicio": "12/01/2027",
-      "Fin": "10/03/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274132PR012/",
-      "Lugar": "Aula Virtual de Formación del Profesorado",
-      "Inicio inscripción": "30/11/2026",
-      "Fin inscripción": "11/12/2026",
-      "Horas": "30"
     },
     {
       "Código": "279932KPI441",

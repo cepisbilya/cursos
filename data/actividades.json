@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-12T11:08:00.677990+00:00",
-  "total": 35,
+  "generado": "2026-12-13T02:56:39.206784+00:00",
+  "total": 36,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -121,6 +121,21 @@
       "Inicio inscripción": "11/12/2026",
       "Fin inscripción": "10/01/2027",
       "Horas": "50"
+    },
+    {
+      "Código": "274127ACT019",
+      "Título": "LA INVESTIGACIÓN LLEGA AL AULA: DIVULGACIÓN CIENTÍFICA EN PRIMERA PERSONA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "13/01/2027",
+      "Fin": "03/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT019/",
+      "Lugar": "CEP DE SEVILLA",
+      "Inicio inscripción": "11/12/2026",
+      "Fin inscripción": "08/01/2027",
+      "Horas": "9"
     },
     {
       "Código": "274127AFP006",

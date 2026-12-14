@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-13T17:45:57.609781+00:00",
-  "total": 36,
+  "generado": "2026-12-14T07:56:02.631687+00:00",
+  "total": 37,
   "actividades": [
     {
       "Código": "274127AAD001",
@@ -418,6 +418,21 @@
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274129ES07/",
       "Lugar": "CEP OSUNA-ÉCIJA Y AVFP",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "30"
+    },
+    {
+      "Código": "274129INF01",
+      "Título": "FABRICACIÓN DIGITAL Y ROBÓTICA EN EL AULA DE INFANTIL DESDE CERO",
+      "CEP": "CEP Osuna - Écija",
+      "Modalidad": "Curso Semipresencial",
+      "Dirigido a": "Educación infantil",
+      "Inicio": "14/01/2027",
+      "Fin": "04/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274129INF01/",
+      "Lugar": "Centro del profesorado de Osuna-Écija",
       "Inicio inscripción": "14/12/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "30"

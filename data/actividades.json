@@ -1,7 +1,22 @@
 {
-  "generado": "2026-12-14T07:56:02.631687+00:00",
-  "total": 37,
+  "generado": "2026-12-15T05:10:31.938804+00:00",
+  "total": 45,
   "actividades": [
+    {
+      "Código": "Dirigido al profesor",
+      "Título": "APLICACIÓN DIDÁCTICA DE CLASSROOM Y HERRAMIENTAS DE GOOGLE. INICIACIÓN",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "10/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/Dirigido al profesor/",
+      "Lugar": "AULA VIRTUAL DE FORMACIÓN DEL PROFESORADO",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "50"
+    },
     {
       "Código": "274127AAD001",
       "Título": "CONVIVENCIA POSITIVA, MEDIACIÓN Y SOCIOGRAMAS",
@@ -237,10 +252,25 @@
       "Fin": "01/02/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF006/",
-      "Lugar": "AULA VIRTUAL  DE FORMACIÓN DEL PROFESORADO",
+      "Lugar": "CEIP BLAS INFANTE",
       "Inicio inscripción": "09/12/2026",
-      "Fin inscripción": "21/12/2026",
+      "Fin inscripción": "18/12/2026",
       "Horas": "9"
+    },
+    {
+      "Código": "274127INF007",
+      "Título": "APRENDIZAJE COOPERATIVO PARA LA MEJORA DE LA CONVIVENCIA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso con Seguimiento",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "13/05/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF007/",
+      "Lugar": "CEIP SAN JOSÉ OBRERO  (SEVILLA)",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "8"
     },
     {
       "Código": "274127INF017",
@@ -256,6 +286,66 @@
       "Inicio inscripción": "10/12/2026",
       "Fin inscripción": "21/12/2026",
       "Horas": "9"
+    },
+    {
+      "Código": "274127INF018",
+      "Título": "CUADERNO SÉNECA Y EVALUACIÓN CRITERIAL EN EL CEIP BORBOLLA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "25/01/2027",
+      "Fin": "22/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF018/",
+      "Lugar": "CEIP BORBOLLA",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "15/01/2027",
+      "Horas": "9"
+    },
+    {
+      "Código": "274127NEE007",
+      "Título": "DETECCIÓN DE NEE Y SÉNECA: NORMATIVA Y PROCEDIMIENTO DOCENTE",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "20/01/2027",
+      "Fin": "11/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127NEE007/",
+      "Lugar": "AVFP",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "15/01/2027",
+      "Horas": "8"
+    },
+    {
+      "Código": "274127NEE012",
+      "Título": "EL AULA TEA COMO PUENTE A LA INCLUSIÓN",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "21/01/2027",
+      "Fin": "04/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127NEE012/",
+      "Lugar": "CEIP MAESTRO JOSÉ FUENTES",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "9"
+    },
+    {
+      "Código": "274127PER006",
+      "Título": "CURSO DE PRIMEROS AUXILIOS Y MANEJO DEL DESFIBRILADOR EXTERNO-ASESORÍAS CEP SEVILLA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "13/01/2027",
+      "Fin": "14/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PER006/",
+      "Lugar": "CEP DE SEVILLA",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "08/01/2027",
+      "Horas": "8"
     },
     {
       "Código": "274127PER007",
@@ -284,7 +374,7 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PER009/",
       "Lugar": "Lugares de interés patrimonial de Sevilla.",
       "Inicio inscripción": "10/12/2026",
-      "Fin inscripción": "10/01/2027",
+      "Fin inscripción": "08/01/2027",
       "Horas": "12"
     },
     {
@@ -299,7 +389,7 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PER013/",
       "Lugar": "CEP de Sevilla",
       "Inicio inscripción": "11/12/2026",
-      "Fin inscripción": "10/01/2027",
+      "Fin inscripción": "08/01/2027",
       "Horas": "9"
     },
     {
@@ -315,6 +405,21 @@
       "Lugar": "CEP DE SEVILLA",
       "Inicio inscripción": "09/11/2026",
       "Fin inscripción": "28/01/2027",
+      "Horas": "9"
+    },
+    {
+      "Código": "274127PRI010",
+      "Título": "GESTIÓN EMOCIONAL Y CONTROL DE LA CONVIVENCIA EN EL AULA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "11/01/2027",
+      "Fin": "30/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI010/",
+      "Lugar": "CEIP PRÍNCIPE DE ASTURIAS",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "29/12/2026",
       "Horas": "9"
     },
     {
@@ -346,6 +451,21 @@
       "Inicio inscripción": "23/11/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "10"
+    },
+    {
+      "Código": "274127QPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "20/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127QPF429/",
+      "Lugar": "Aula Virtual de Formación del Profesorado",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "70"
     },
     {
       "Código": "279927KPF576",

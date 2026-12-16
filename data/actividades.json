@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T01:13:19.429056+00:00",
+  "generado": "2026-12-16T12:28:53.893920+00:00",
   "total": 43,
   "actividades": [
     {
@@ -378,21 +378,6 @@
       "Horas": "9"
     },
     {
-      "Código": "274127PRI012",
-      "Título": "PENTAMANÍA, DEL GR. ¿¿¿¿¿ /PÉNTE/ 'CINCO' Y -MANÍA",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Internivelar",
-      "Inicio": "18/01/2027",
-      "Fin": "05/04/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI012/",
-      "Lugar": "CEIP SAN ISIDORO",
-      "Inicio inscripción": "02/12/2026",
-      "Fin inscripción": "12/12/2026",
-      "Horas": "9"
-    },
-    {
       "Código": "274127PRI024",
       "Título": "DRAMA FOR SCIENCE TEACHERS IN BILINGUAL CONTEXTS",
       "CEP": "CEP Sevilla",
@@ -406,6 +391,36 @@
       "Inicio inscripción": "23/11/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "10"
+    },
+    {
+      "Código": "274127PRI029",
+      "Título": "EL DÍA A DÍA DEL ALUMNADO TEA EN EL AULA ORDINARIA EN EL CEIP ÁNGEL GANIVET",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "27/01/2027",
+      "Fin": "31/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI029/",
+      "Lugar": "",
+      "Inicio inscripción": "",
+      "Fin inscripción": "",
+      "Horas": ""
+    },
+    {
+      "Código": "274127PRI032",
+      "Título": "LA EVALUACIÓN COMPETENCIAL EN EL CEIP SANTA CLARA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "19/01/2027",
+      "Fin": "20/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI032/",
+      "Lugar": "CEIP Santa Clara",
+      "Inicio inscripción": "16/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "9"
     },
     {
       "Código": "274127QPF429",
@@ -436,36 +451,6 @@
       "Inicio inscripción": "03/12/2026",
       "Fin inscripción": "16/12/2026",
       "Horas": "30"
-    },
-    {
-      "Código": "274128ACT004",
-      "Título": "DESARROLLO DE LA COMPETENCIA MATEMÁTICA. INFANTIL Y PRIMARIA",
-      "CEP": "CEP Castilleja de la Cuesta",
-      "Modalidad": "Curso",
-      "Dirigido a": "Internivelar",
-      "Inicio": "12/01/2027",
-      "Fin": "23/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274128ACT004/",
-      "Lugar": "MAIRENA DEL ALJARAFE",
-      "Inicio inscripción": "26/11/2026",
-      "Fin inscripción": "21/12/2026",
-      "Horas": "12"
-    },
-    {
-      "Código": "279928KPF230",
-      "Título": "GESTIÓN ECONÓMICA PARA SECRETARÍAS",
-      "CEP": "CEP Castilleja de la Cuesta",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Equipos directivos",
-      "Inicio": "21/01/2027",
-      "Fin": "18/03/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279928KPF230/",
-      "Lugar": "",
-      "Inicio inscripción": "10/12/2026",
-      "Fin inscripción": "11/01/2027",
-      "Horas": "40"
     },
     {
       "Código": "274129ES06",
@@ -586,6 +571,21 @@
       "Inicio inscripción": "09/12/2026",
       "Fin inscripción": "14/01/2027",
       "Horas": "12"
+    },
+    {
+      "Código": "274130AD004",
+      "Título": "ATENCIÓN AL ALUMNADO CON NEE QUE PRESENTA TRASTORNOS GRAVES DE CONDUCTA",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "23/02/2027",
+      "Fin": "14/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130AD004/",
+      "Lugar": "Aula Virtual de Formación del Profesorado",
+      "Inicio inscripción": "16/12/2026",
+      "Fin inscripción": "09/02/2027",
+      "Horas": "30"
     },
     {
       "Código": "274131GE011",

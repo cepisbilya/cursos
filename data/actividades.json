@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T12:28:53.893920+00:00",
-  "total": 43,
+  "generado": "2026-12-16T21:45:30.099005+00:00",
+  "total": 46,
   "actividades": [
     {
       "Código": "274127AAD010",
@@ -91,6 +91,21 @@
       "Inicio inscripción": "03/12/2026",
       "Fin inscripción": "23/12/2026",
       "Horas": "20"
+    },
+    {
+      "Código": "274127AFP027",
+      "Título": "MOULAGE ; MODELADO SOBRE MANIQUÍ",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Inicio": "23/01/2027",
+      "Fin": "30/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP027/",
+      "Lugar": "IES PABLO PICASSO",
+      "Inicio inscripción": "09/12/2026",
+      "Fin inscripción": "08/01/2027",
+      "Horas": "24"
     },
     {
       "Código": "274127AKPF555",
@@ -402,10 +417,10 @@
       "Fin": "31/03/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI029/",
-      "Lugar": "",
-      "Inicio inscripción": "",
-      "Fin inscripción": "",
-      "Horas": ""
+      "Lugar": "CEIP Ángel Ganivet",
+      "Inicio inscripción": "16/12/2026",
+      "Fin inscripción": "17/01/2027",
+      "Horas": "9"
     },
     {
       "Código": "274127PRI032",
@@ -451,6 +466,36 @@
       "Inicio inscripción": "03/12/2026",
       "Fin inscripción": "16/12/2026",
       "Horas": "30"
+    },
+    {
+      "Código": "274128ACT004",
+      "Título": "DESARROLLO DE LA COMPETENCIA MATEMÁTICA. INFANTIL Y PRIMARIA",
+      "CEP": "CEP Castilleja de la Cuesta",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "12/01/2027",
+      "Fin": "23/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274128ACT004/",
+      "Lugar": "MAIRENA DEL ALJARAFE",
+      "Inicio inscripción": "26/11/2026",
+      "Fin inscripción": "21/12/2026",
+      "Horas": "12"
+    },
+    {
+      "Código": "279928KPF230",
+      "Título": "GESTIÓN ECONÓMICA PARA SECRETARÍAS",
+      "CEP": "CEP Castilleja de la Cuesta",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Equipos directivos",
+      "Inicio": "21/01/2027",
+      "Fin": "18/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279928KPF230/",
+      "Lugar": "",
+      "Inicio inscripción": "10/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "40"
     },
     {
       "Código": "274129ES06",

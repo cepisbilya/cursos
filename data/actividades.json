@@ -1,67 +1,7 @@
 {
-  "generado": "2026-12-15T05:10:31.938804+00:00",
-  "total": 45,
+  "generado": "2026-12-16T01:13:19.429056+00:00",
+  "total": 43,
   "actividades": [
-    {
-      "Código": "Dirigido al profesor",
-      "Título": "APLICACIÓN DIDÁCTICA DE CLASSROOM Y HERRAMIENTAS DE GOOGLE. INICIACIÓN",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Internivelar",
-      "Inicio": "18/01/2027",
-      "Fin": "10/03/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/Dirigido al profesor/",
-      "Lugar": "AULA VIRTUAL DE FORMACIÓN DEL PROFESORADO",
-      "Inicio inscripción": "14/12/2026",
-      "Fin inscripción": "10/01/2027",
-      "Horas": "50"
-    },
-    {
-      "Código": "274127AAD001",
-      "Título": "CONVIVENCIA POSITIVA, MEDIACIÓN Y SOCIOGRAMAS",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Internivelar",
-      "Inicio": "13/01/2027",
-      "Fin": "03/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD001/",
-      "Lugar": "CEP de Sevilla",
-      "Inicio inscripción": "11/11/2026",
-      "Fin inscripción": "14/12/2026",
-      "Horas": "12"
-    },
-    {
-      "Código": "274127AAD002",
-      "Título": "GESTIÓN DEL AULA: LOS PROBLEMAS COMO OPORTUNIDADES",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Educación secundaria obligatoria",
-      "Inicio": "20/01/2027",
-      "Fin": "28/01/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD002/",
-      "Lugar": "CEP de Sevilla",
-      "Inicio inscripción": "13/11/2026",
-      "Fin inscripción": "14/12/2026",
-      "Horas": "9"
-    },
-    {
-      "Código": "274127AAD004",
-      "Título": "CREACIÓN DE MOLDES Y USO DEL HORNO. INICIACIÓN",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Internivelar",
-      "Inicio": "12/01/2027",
-      "Fin": "09/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD004/",
-      "Lugar": "IES MIGUEL DE CERVANTES",
-      "Inicio inscripción": "12/11/2026",
-      "Fin inscripción": "14/12/2026",
-      "Horas": "17"
-    },
     {
       "Código": "274127AAD010",
       "Título": "CREACIÓN DE MICROTEATROS-MUSICALES",
@@ -76,21 +16,6 @@
       "Inicio inscripción": "11/12/2026",
       "Fin inscripción": "10/01/2027",
       "Horas": "22"
-    },
-    {
-      "Código": "274127AAD012",
-      "Título": "MUSICOTERAPIA EN EL AULA",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Educación secundaria obligatoria",
-      "Inicio": "11/01/2027",
-      "Fin": "27/01/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD012/",
-      "Lugar": "CEP de Sevilla",
-      "Inicio inscripción": "16/11/2026",
-      "Fin inscripción": "14/12/2026",
-      "Horas": "10"
     },
     {
       "Código": "274127ACS011",
@@ -168,19 +93,19 @@
       "Horas": "20"
     },
     {
-      "Código": "274127ALI006",
-      "Título": "ENTRENAR EL PENSAMIENTO CRÍTICO, LA ATENCIÓN Y EL CUIDADO DEL ALUMNADO",
+      "Código": "274127AKPF555",
+      "Título": "CUADERNO DE CLASE DE SÉNECA PARA LA EVALUACIÓN COMPETENCIAL. SECUNDARIA Y BACHILLERATO",
       "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
+      "Modalidad": "Curso a Distancia",
       "Dirigido a": "Internivelar",
-      "Inicio": "11/01/2027",
-      "Fin": "20/01/2027",
+      "Inicio": "27/01/2027",
+      "Fin": "10/03/2027",
       "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ALI006/",
-      "Lugar": "Aula Virtual del Profesorado",
-      "Inicio inscripción": "24/11/2026",
-      "Fin inscripción": "15/12/2026",
-      "Horas": "12"
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AKPF555/",
+      "Lugar": "AVFP",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "17/01/2027",
+      "Horas": "50"
     },
     {
       "Código": "274127ALI021",
@@ -303,10 +228,25 @@
       "Horas": "9"
     },
     {
+      "Código": "274127KPF508",
+      "Título": "APLICACIÓN DIDÁCTICA DE CLASSROOM Y HERRAMIENTAS DE GOOGLE. INICIACIÓN",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "10/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127KPF508/",
+      "Lugar": "AULA VIRTUAL DE FORMACIÓN DEL PROFESORADO",
+      "Inicio inscripción": "14/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "50"
+    },
+    {
       "Código": "274127NEE007",
       "Título": "DETECCIÓN DE NEE Y SÉNECA: NORMATIVA Y PROCEDIMIENTO DOCENTE",
       "CEP": "CEP Sevilla",
-      "Modalidad": "Curso a Distancia",
+      "Modalidad": "Curso Semipresencial",
       "Dirigido a": "Internivelar",
       "Inicio": "20/01/2027",
       "Fin": "11/02/2027",
@@ -406,6 +346,21 @@
       "Inicio inscripción": "09/11/2026",
       "Fin inscripción": "28/01/2027",
       "Horas": "9"
+    },
+    {
+      "Código": "274127PRI007",
+      "Título": "VISITA DEL AULA DEL FUTURO",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "25/01/2027",
+      "Fin": "12/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI007/",
+      "Lugar": "CEP DE SEVILLA",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "8"
     },
     {
       "Código": "274127PRI010",
@@ -663,19 +618,34 @@
       "Horas": "3"
     },
     {
-      "Código": "279932KPI441",
-      "Título": "JORNADA DE FORMACIÓN CAMBRIDGE: CLIL METHODOLOGY AND PRACTICE",
-      "CEP": "CEP Lora del Río",
-      "Modalidad": "Curso a Distancia",
+      "Código": "274131GE014",
+      "Título": "PRIMEROS PASOS PRÁCTICOS CON LOS NUEVOS RECURSOS TECNOLÓGICOS NIVEL 1_ZONA UTRERA",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso con Seguimiento",
       "Dirigido a": "Internivelar",
-      "Inicio": "14/01/2027",
-      "Fin": "04/03/2027",
+      "Inicio": "21/01/2027",
+      "Fin": "04/02/2027",
       "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279932KPI441/",
-      "Lugar": "",
-      "Inicio inscripción": "04/12/2026",
-      "Fin inscripción": "15/12/2026",
-      "Horas": "8"
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE014/",
+      "Lugar": "CEIP Alfonso de Orleans (Utrera)",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "12"
+    },
+    {
+      "Código": "274131GE016",
+      "Título": "PRIMEROS PASOS PRÁCTICOS CON LOS NUEVOS RECURSOS TECNOLÓGICOS NIVEL 1_ZONA LEBRIJA",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso con Seguimiento",
+      "Dirigido a": "Internivelar",
+      "Inicio": "21/01/2027",
+      "Fin": "04/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE016/",
+      "Lugar": "AULA DEL FUTURO CEP LEBRIJA",
+      "Inicio inscripción": "15/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "12"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T02:27:05.802860+00:00",
-  "total": 46,
+  "generado": "2026-12-17T09:52:49.325716+00:00",
+  "total": 48,
   "actividades": [
     {
       "Código": "274127AAD010",
@@ -453,21 +453,6 @@
       "Horas": "70"
     },
     {
-      "Código": "279927KPF576",
-      "Título": "576. COMPETENCIA LECTORA NIVEL INICIACIÓN SECUNDARIA Y CFGB",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Internivelar",
-      "Inicio": "11/01/2027",
-      "Fin": "26/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279927KPF576/",
-      "Lugar": "",
-      "Inicio inscripción": "03/12/2026",
-      "Fin inscripción": "16/12/2026",
-      "Horas": "30"
-    },
-    {
       "Código": "274128ACT004",
       "Título": "DESARROLLO DE LA COMPETENCIA MATEMÁTICA. INFANTIL Y PRIMARIA",
       "CEP": "CEP Castilleja de la Cuesta",
@@ -633,6 +618,36 @@
       "Horas": "30"
     },
     {
+      "Código": "274130ARD003",
+      "Título": "V JORNADAS DE DIDÁCTICA DEL FLAMENCO",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Jornadas",
+      "Dirigido a": "Internivelar",
+      "Inicio": "21/01/2027",
+      "Fin": "28/01/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130ARD003/",
+      "Lugar": "CIUDAD DEL CONOCIMIENTO",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "15/01/2027",
+      "Horas": "8"
+    },
+    {
+      "Código": "274130LIN001",
+      "Título": "LA COMPETENCIA COMUNICATIVA EN EL AULA",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "22/01/2027",
+      "Fin": "05/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130LIN001/",
+      "Lugar": "Aula Virtual de Formación del Profesorado",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "40"
+    },
+    {
       "Código": "274131GE011",
       "Título": "RECURSOS PARA LA CONVIVENCIA: LA MEDIACIÓN ESCOLAR",
       "CEP": "CEP Lebrija",
@@ -691,6 +706,21 @@
       "Inicio inscripción": "15/12/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "12"
+    },
+    {
+      "Código": "274131GE022",
+      "Título": "CÓMO MEJORAR LA COMPRENSIÓN LECTORA DENTRO DEL AULA",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "29/01/2027",
+      "Fin": "05/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE022/",
+      "Lugar": "Aula Virtual de Formación del Profesorado",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "05/04/2027",
+      "Horas": "40"
     }
   ]
 }

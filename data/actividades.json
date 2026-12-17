@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-17T09:52:49.325716+00:00",
-  "total": 48,
+  "generado": "2026-12-17T16:38:17.639353+00:00",
+  "total": 55,
   "actividades": [
     {
       "Código": "274127AAD010",
@@ -89,7 +89,7 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP006/",
       "Lugar": "IES MURILLO",
       "Inicio inscripción": "03/12/2026",
-      "Fin inscripción": "23/12/2026",
+      "Fin inscripción": "20/12/2026",
       "Horas": "20"
     },
     {
@@ -453,8 +453,38 @@
       "Horas": "70"
     },
     {
+      "Código": "274127REL004",
+      "Título": "INTERVENCIÓN PEDAGÓGICA Y SOPORTE SOCIOEMOCIONAL CON EL ALUMNADO DE RELIGIÓN.",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "29/01/2027",
+      "Fin": "17/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127REL004/",
+      "Lugar": "Sede de la Asociación Escucha",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "12/01/2027",
+      "Horas": "20"
+    },
+    {
+      "Código": "274127REL012",
+      "Título": "AULA DE RELIGIÓN EVANGÉLICA:GESTIÓN INTERCULTURAL Y DIVERSIDAD GITANA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso Semipresencial",
+      "Dirigido a": "Internivelar",
+      "Inicio": "26/01/2027",
+      "Fin": "23/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127REL012/",
+      "Lugar": "Aula Virtual de Formación del Profesorado (AVFP)",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "17/01/2027",
+      "Horas": "20"
+    },
+    {
       "Código": "274128ACT004",
-      "Título": "DESARROLLO DE LA COMPETENCIA MATEMÁTICA. INFANTIL Y PRIMARIA",
+      "Título": "DESARROLLO DE LA COMPETENCIA MATEMÁTICA · INFANTIL Y PRIMARIA",
       "CEP": "CEP Castilleja de la Cuesta",
       "Modalidad": "Curso",
       "Dirigido a": "Internivelar",
@@ -466,6 +496,51 @@
       "Inicio inscripción": "26/11/2026",
       "Fin inscripción": "21/12/2026",
       "Horas": "12"
+    },
+    {
+      "Código": "274128FP006",
+      "Título": "EXCEL AVANZADO PARA FORMACIÓN PROFESIONAL",
+      "CEP": "CEP Castilleja de la Cuesta",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Inicio": "25/01/2027",
+      "Fin": "06/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274128FP006/",
+      "Lugar": "",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "15/01/2027",
+      "Horas": "45"
+    },
+    {
+      "Código": "274128FP007",
+      "Título": "ACTUALIZACIÓN FISCAL PARA DOCENTES: IVA 360",
+      "CEP": "CEP Castilleja de la Cuesta",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Inicio": "25/01/2027",
+      "Fin": "04/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274128FP007/",
+      "Lugar": "",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "14/01/2027",
+      "Horas": "35"
+    },
+    {
+      "Código": "274128FP055",
+      "Título": "INTRODUCCIÓN A PROXMOX VE",
+      "CEP": "CEP Castilleja de la Cuesta",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Form. profesional y art. plast. y diseño",
+      "Inicio": "25/01/2027",
+      "Fin": "04/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274128FP055/",
+      "Lugar": "",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "15/01/2027",
+      "Horas": "40"
     },
     {
       "Código": "279928KPF230",
@@ -633,6 +708,36 @@
       "Horas": "8"
     },
     {
+      "Código": "274130CC003",
+      "Título": "GENERADOR DE SITUACIONES DE APRENDIZAJE (CON PE y ACS) A TRAVÉS DE INTELIGENCIA ARTIFICIAL",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "25/01/2027",
+      "Fin": "15/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130CC003/",
+      "Lugar": "Aula Virtual de Formación del Profesorado",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "15/01/2027",
+      "Horas": "40"
+    },
+    {
+      "Código": "274130INF001",
+      "Título": "EVALUAR POR COMPETENCIAS EN SÉNECA. EDUCACIÓN INFANTIL 3-6 AÑOS",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso",
+      "Dirigido a": "Educación infantil",
+      "Inicio": "27/01/2027",
+      "Fin": "10/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130INF001/",
+      "Lugar": "CEP de Mairena del Alcor",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "18/01/2027",
+      "Horas": "9"
+    },
+    {
       "Código": "274130LIN001",
       "Título": "LA COMPETENCIA COMUNICATIVA EN EL AULA",
       "CEP": "CEP Mairena del Alcor",
@@ -719,7 +824,7 @@
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE022/",
       "Lugar": "Aula Virtual de Formación del Profesorado",
       "Inicio inscripción": "17/12/2026",
-      "Fin inscripción": "05/04/2027",
+      "Fin inscripción": "26/01/2027",
       "Horas": "40"
     }
   ]

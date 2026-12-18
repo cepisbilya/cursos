@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-18T06:37:19.104282+00:00",
-  "total": 55,
+  "generado": "2026-12-18T13:57:05.152829+00:00",
+  "total": 56,
   "actividades": [
     {
       "Código": "274127AAD010",
@@ -87,10 +87,10 @@
       "Fin": "04/05/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP006/",
-      "Lugar": "IES MURILLO",
-      "Inicio inscripción": "03/12/2026",
-      "Fin inscripción": "20/12/2026",
-      "Horas": "20"
+      "Lugar": "",
+      "Inicio inscripción": "",
+      "Fin inscripción": "",
+      "Horas": ""
     },
     {
       "Código": "274127AFP027",
@@ -417,10 +417,10 @@
       "Fin": "31/03/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI029/",
-      "Lugar": "CEIP Ángel Ganivet",
-      "Inicio inscripción": "16/12/2026",
-      "Fin inscripción": "17/01/2027",
-      "Horas": "9"
+      "Lugar": "",
+      "Inicio inscripción": "",
+      "Fin inscripción": "",
+      "Horas": ""
     },
     {
       "Código": "274127PRI032",
@@ -633,6 +633,21 @@
       "Horas": "30"
     },
     {
+      "Código": "274129INT09",
+      "Título": "LENGUA DE SIGNOS ESPAÑOLA. NIVEL INICIAL",
+      "CEP": "CEP Osuna - Écija",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "13/01/2027",
+      "Fin": "10/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274129INT09/",
+      "Lugar": "CEP OSUNA-ÉCIJA Y WEBEX",
+      "Inicio inscripción": "18/12/2026",
+      "Fin inscripción": "11/01/2027",
+      "Horas": "20"
+    },
+    {
       "Código": "274129PR01",
       "Título": "FABRICACIÓN DIGITAL Y ROBÓTICA EN EL AULA DE PRIMARIA DESDE CERO",
       "CEP": "CEP Osuna - Écija",
@@ -646,21 +661,6 @@
       "Inicio inscripción": "14/12/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "30"
-    },
-    {
-      "Código": "279929KPF617",
-      "Título": "FORMACIÓN EN FOTOPROTECCIÓN PARA EL PROFESORADO",
-      "CEP": "CEP Osuna - Écija",
-      "Modalidad": "Curso a Distancia",
-      "Dirigido a": "Internivelar",
-      "Inicio": "11/01/2027",
-      "Fin": "12/02/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/279929KPF617/",
-      "Lugar": "",
-      "Inicio inscripción": "11/12/2026",
-      "Fin inscripción": "17/12/2026",
-      "Horas": "8"
     },
     {
       "Código": "274130AD002",
@@ -751,6 +751,21 @@
       "Inicio inscripción": "17/12/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "40"
+    },
+    {
+      "Código": "274130QPF429",
+      "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "27/01/2027",
+      "Fin": "17/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130QPF429/",
+      "Lugar": "",
+      "Inicio inscripción": "18/12/2026",
+      "Fin inscripción": "12/01/2027",
+      "Horas": "70"
     },
     {
       "Código": "274131GE011",

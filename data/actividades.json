@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-18T13:57:05.152829+00:00",
+  "generado": "2026-12-18T18:56:11.250829+00:00",
   "total": 56,
   "actividades": [
     {
@@ -87,10 +87,10 @@
       "Fin": "04/05/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AFP006/",
-      "Lugar": "",
-      "Inicio inscripción": "",
-      "Fin inscripción": "",
-      "Horas": ""
+      "Lugar": "IES MURILLO",
+      "Inicio inscripción": "03/12/2026",
+      "Fin inscripción": "20/12/2026",
+      "Horas": "20"
     },
     {
       "Código": "274127AFP027",
@@ -417,10 +417,10 @@
       "Fin": "31/03/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI029/",
-      "Lugar": "",
-      "Inicio inscripción": "",
-      "Fin inscripción": "",
-      "Horas": ""
+      "Lugar": "CEIP Ángel Ganivet",
+      "Inicio inscripción": "16/12/2026",
+      "Fin inscripción": "17/01/2027",
+      "Horas": "9"
     },
     {
       "Código": "274127PRI032",

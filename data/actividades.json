@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T02:13:45.518791+00:00",
+  "generado": "2026-12-19T07:57:27.715987+00:00",
   "total": 56,
   "actividades": [
     {
@@ -477,10 +477,10 @@
       "Fin": "23/02/2027",
       "Estado": "Abierto plazo solicitudes",
       "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127REL012/",
-      "Lugar": "",
-      "Inicio inscripción": "",
-      "Fin inscripción": "",
-      "Horas": ""
+      "Lugar": "Aula Virtual de Formación del Profesorado (AVFP)",
+      "Inicio inscripción": "17/12/2026",
+      "Fin inscripción": "17/01/2027",
+      "Horas": "20"
     },
     {
       "Código": "274128ACT004",

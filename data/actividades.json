@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-21T02:08:05.357338+00:00",
-  "total": 56,
+  "generado": "2026-12-21T08:57:14.793872+00:00",
+  "total": 60,
   "actividades": [
     {
       "Código": "274127AAD010",
@@ -738,6 +738,21 @@
       "Horas": "9"
     },
     {
+      "Código": "274130INT004",
+      "Título": "ERASMUS+ DESDE CERO: CONOCE SUS POSIBILIDADES",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "01/02/2027",
+      "Fin": "03/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130INT004/",
+      "Lugar": "CEP de Mairena del Alcor",
+      "Inicio inscripción": "21/12/2026",
+      "Fin inscripción": "22/01/2027",
+      "Horas": "8"
+    },
+    {
       "Código": "274130LIN001",
       "Título": "LA COMPETENCIA COMUNICATIVA EN EL AULA",
       "CEP": "CEP Mairena del Alcor",
@@ -751,6 +766,21 @@
       "Inicio inscripción": "17/12/2026",
       "Fin inscripción": "11/01/2027",
       "Horas": "40"
+    },
+    {
+      "Código": "274130PER005",
+      "Título": "ORIENTACIÓN ACADÉMICA Y PROFESIONAL EN EDUCACIÓN PERMANENTE",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso",
+      "Dirigido a": "Educación Permanente",
+      "Inicio": "26/01/2027",
+      "Fin": "02/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130PER005/",
+      "Lugar": "CEP de Sevilla",
+      "Inicio inscripción": "21/12/2026",
+      "Fin inscripción": "18/01/2027",
+      "Horas": "8"
     },
     {
       "Código": "274130QPF429",
@@ -828,6 +858,21 @@
       "Horas": "12"
     },
     {
+      "Código": "274131GE019",
+      "Título": "ACTUALIZACIÓN EN EL APRENDIZAJE DEL ÁREA DE MATEMÁTICAS CON MATERIAL MANIPULATIVO",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso con Seguimiento",
+      "Dirigido a": "Educación primaria",
+      "Inicio": "28/01/2027",
+      "Fin": "11/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE019/",
+      "Lugar": "CEIP EL PINAR",
+      "Inicio inscripción": "21/12/2026",
+      "Fin inscripción": "20/01/2027",
+      "Horas": "20"
+    },
+    {
       "Código": "274131GE022",
       "Título": "CÓMO MEJORAR LA COMPRENSIÓN LECTORA DENTRO DEL AULA",
       "CEP": "CEP Lebrija",
@@ -841,6 +886,21 @@
       "Inicio inscripción": "17/12/2026",
       "Fin inscripción": "26/01/2027",
       "Horas": "40"
+    },
+    {
+      "Código": "274131GE026",
+      "Título": "MATEMÁTICAS SINGAPUR. UNA ALTERNATIVA PARA LA RESOLUCIÓN DE PROBLEMAS",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso Semipresencial",
+      "Dirigido a": "Educación primaria",
+      "Inicio": "03/02/2027",
+      "Fin": "03/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE026/",
+      "Lugar": "Aula Virtual del Profesorado",
+      "Inicio inscripción": "21/12/2026",
+      "Fin inscripción": "25/01/2027",
+      "Horas": "20"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T01:27:26.375086+00:00",
+  "generado": "2026-12-22T08:55:47.726451+00:00",
   "total": 58,
   "actividades": [
     {
@@ -198,21 +198,6 @@
       "Horas": "8"
     },
     {
-      "Código": "274127INF017",
-      "Título": "ATENCIÓN AL ALUMNADO TEA EN EL AULA ORDINARIA CEIP ANÍBAL GONZÁLEZ",
-      "CEP": "CEP Sevilla",
-      "Modalidad": "Curso",
-      "Dirigido a": "Internivelar",
-      "Inicio": "19/01/2027",
-      "Fin": "30/03/2027",
-      "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF017/",
-      "Lugar": "CEIP ANÍBAL GONZÁLEZ",
-      "Inicio inscripción": "10/12/2026",
-      "Fin inscripción": "21/12/2026",
-      "Horas": "9"
-    },
-    {
       "Código": "274127INF018",
       "Título": "CUADERNO SÉNECA Y EVALUACIÓN CRITERIAL EN EL CEIP BORBOLLA",
       "CEP": "CEP Sevilla",
@@ -316,6 +301,21 @@
       "Inicio inscripción": "10/12/2026",
       "Fin inscripción": "08/01/2027",
       "Horas": "12"
+    },
+    {
+      "Código": "274127PER011",
+      "Título": "ENCUENTRO DE DIRECCIONES DE EDUCACIÓN PERMANENTE",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Encuentro",
+      "Dirigido a": "Educación Permanente",
+      "Inicio": "03/02/2027",
+      "Fin": "03/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PER011/",
+      "Lugar": "Aula 3 CEP DE SEVILLA",
+      "Inicio inscripción": "22/12/2026",
+      "Fin inscripción": "20/01/2027",
+      "Horas": "4"
     },
     {
       "Código": "274127PER013",

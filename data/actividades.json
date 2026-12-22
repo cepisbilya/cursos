@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-22T08:55:47.726451+00:00",
-  "total": 58,
+  "generado": "2026-12-22T16:47:43.553835+00:00",
+  "total": 61,
   "actividades": [
     {
       "Código": "274127AAD009",
@@ -108,6 +108,21 @@
       "Horas": "40"
     },
     {
+      "Código": "274127ACT024",
+      "Título": "PROYECTO STEAM: TRANSFORMACIONES ENERGÉTICAS EN LA COCINA. ENERGÍA, CALOR Y TRABAJO. LA COCINA COMO RECURSO PARA LA INVESTIGACIÓN Y EL APRENDIZAJE.",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "18/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACT024/",
+      "Lugar": "",
+      "Inicio inscripción": "22/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "40"
+    },
+    {
       "Código": "274127AFP006",
       "Título": "DISEÑO, EVALUACIÓN Y APLICACIÓN DE SISTEMAS AUMENTATIVOS Y ALTERNATIVOS DE COMUNICACIÓN (SAAC) EN CONTEXTOS EDUCATIVOS Y TERAPÉUTICOS",
       "CEP": "CEP Sevilla",
@@ -168,19 +183,19 @@
       "Horas": "9"
     },
     {
-      "Código": "274127ARE008",
-      "Título": "MÁS ALLÁ DE LA TÉCNICA: SALUD Y PROTECCIÓN EN LA FORMACIÓN DE LA DANZA",
+      "Código": "274127INF004",
+      "Título": "PROGRAMA DE IMPLANTACIÓN DE INTELIGENCIA EMOCIONAL",
       "CEP": "CEP Sevilla",
       "Modalidad": "Curso",
-      "Dirigido a": "Enseñanzas de regimen especial",
-      "Inicio": "19/01/2027",
-      "Fin": "11/05/2027",
+      "Dirigido a": "Internivelar",
+      "Inicio": "11/01/2027",
+      "Fin": "26/04/2027",
       "Estado": "Abierto plazo solicitudes",
-      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ARE008/",
-      "Lugar": "AVFP",
-      "Inicio inscripción": "10/12/2026",
-      "Fin inscripción": "22/12/2026",
-      "Horas": "12"
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF004/",
+      "Lugar": "CEIP LA PAZ (San José de la Rinconada)",
+      "Inicio inscripción": "21/12/2026",
+      "Fin inscripción": "07/01/2027",
+      "Horas": "15"
     },
     {
       "Código": "274127INF007",
@@ -211,6 +226,21 @@
       "Inicio inscripción": "15/12/2026",
       "Fin inscripción": "15/01/2027",
       "Horas": "9"
+    },
+    {
+      "Código": "274127KPF484",
+      "Título": "LA CIBERSEGURIDAD EN EL ÁMBITO EDUCATIVO",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso a Distancia",
+      "Dirigido a": "Internivelar",
+      "Inicio": "19/01/2027",
+      "Fin": "18/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127KPF484/",
+      "Lugar": "Aula Virtual Formación del Profesorado",
+      "Inicio inscripción": "22/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "40"
     },
     {
       "Código": "274127KPF508",
@@ -826,6 +856,21 @@
       "Inicio inscripción": "21/12/2026",
       "Fin inscripción": "20/01/2027",
       "Horas": "20"
+    },
+    {
+      "Código": "274131GE020",
+      "Título": "FUERA EL ABURRIMIENTO, AQUÍ HAY ENTRETENIMIENTO. BUENAS PRÁCTICAS PARA UN RECREO INCLUSIVO",
+      "CEP": "CEP Lebrija",
+      "Modalidad": "Curso con Seguimiento",
+      "Dirigido a": "Internivelar",
+      "Inicio": "27/01/2027",
+      "Fin": "18/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274131GE020/",
+      "Lugar": "AULA VIRTUAL DE FORMACIÓN DEL PROFESORADO",
+      "Inicio inscripción": "22/12/2026",
+      "Fin inscripción": "20/01/2027",
+      "Horas": "12"
     },
     {
       "Código": "274131GE022",

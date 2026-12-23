@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-23T02:22:11.567101+00:00",
-  "total": 61,
+  "generado": "2026-12-23T10:02:14.609755+00:00",
+  "total": 65,
   "actividades": [
     {
       "Código": "274127AAD009",
@@ -46,6 +46,36 @@
       "Inicio inscripción": "30/11/2026",
       "Fin inscripción": "12/01/2027",
       "Horas": "9"
+    },
+    {
+      "Código": "274127ACS024",
+      "Título": "LA RADIO ESCOLAR: CONTROL TÉCNICO Y GRABACIÓN DE UN PODCAST",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "04/02/2027",
+      "Fin": "10/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACS024/",
+      "Lugar": "CEP DE SEVILLA",
+      "Inicio inscripción": "23/12/2026",
+      "Fin inscripción": "27/01/2027",
+      "Horas": "8"
+    },
+    {
+      "Código": "274127ACS025",
+      "Título": "LA RADIO ESCOLAR: CONTROL TÉCNICO Y GRABACIÓN DE UN PODCAST",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "04/02/2027",
+      "Fin": "10/02/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127ACS025/",
+      "Lugar": "CEP DE SEVILLA",
+      "Inicio inscripción": "23/12/2026",
+      "Fin inscripción": "27/01/2027",
+      "Horas": "8"
     },
     {
       "Código": "274127ACT007",
@@ -210,6 +240,21 @@
       "Lugar": "CEIP SAN JOSÉ OBRERO  (SEVILLA)",
       "Inicio inscripción": "14/12/2026",
       "Fin inscripción": "11/01/2027",
+      "Horas": "8"
+    },
+    {
+      "Código": "274127INF013",
+      "Título": "DIÁLOGOS QUE TRANSFORMAN: EL PODER DE LAS TERTULIAS DIALÓGICAS",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso con Seguimiento",
+      "Dirigido a": "Internivelar",
+      "Inicio": "12/01/2027",
+      "Fin": "06/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127INF013/",
+      "Lugar": "CEIP PURÍSIMA CONCEPCIÓN (La Algaba)",
+      "Inicio inscripción": "21/12/2026",
+      "Fin inscripción": "07/01/2027",
       "Horas": "8"
     },
     {
@@ -450,6 +495,21 @@
       "Lugar": "CEIP Santa Clara",
       "Inicio inscripción": "16/12/2026",
       "Fin inscripción": "10/01/2027",
+      "Horas": "9"
+    },
+    {
+      "Código": "274127PRI033",
+      "Título": "ATENCIÓN A LA DIVERSIDAD EN EL CEIP LOPE DE RUEDA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "26/01/2027",
+      "Fin": "04/05/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI033/",
+      "Lugar": "CEIP Lope de Rueda",
+      "Inicio inscripción": "23/12/2026",
+      "Fin inscripción": "14/01/2027",
       "Horas": "9"
     },
     {

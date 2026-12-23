@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-23T10:02:14.609755+00:00",
-  "total": 65,
+  "generado": "2026-12-23T17:19:02.073699+00:00",
+  "total": 68,
   "actividades": [
     {
       "Código": "274127AAD009",
@@ -31,6 +31,21 @@
       "Inicio inscripción": "11/12/2026",
       "Fin inscripción": "10/01/2027",
       "Horas": "22"
+    },
+    {
+      "Código": "274127AAD018",
+      "Título": "EDUCACIÓN INCLUSIVA EN EL IES POLÍGONO SUR:  CONVIVENCIA E INNOVACIÓN",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "26/01/2027",
+      "Fin": "04/05/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127AAD018/",
+      "Lugar": "IES Polígono Sur",
+      "Inicio inscripción": "23/12/2026",
+      "Fin inscripción": "17/01/2027",
+      "Horas": "9"
     },
     {
       "Código": "274127ACS011",
@@ -513,6 +528,21 @@
       "Horas": "9"
     },
     {
+      "Código": "274127PRI035",
+      "Título": "METODOLOGÍAS INCLUSIVAS E INNOVADORAS: LABORATORIOS DE LECTURA",
+      "CEP": "CEP Sevilla",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/01/2027",
+      "Fin": "05/04/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274127PRI035/",
+      "Lugar": "CEIP Juan Sebastián Elcano",
+      "Inicio inscripción": "23/12/2026",
+      "Fin inscripción": "10/01/2027",
+      "Horas": "9"
+    },
+    {
       "Código": "274127QPF429",
       "Título": "COMPETENCIA DIGITAL DOCENTE NIVEL B2",
       "CEP": "CEP Sevilla",
@@ -751,6 +781,21 @@
       "Inicio inscripción": "16/12/2026",
       "Fin inscripción": "09/02/2027",
       "Horas": "30"
+    },
+    {
+      "Código": "274130AD005",
+      "Título": "IMPLEMENTACIÓN DE MEDIDAS GENERALES DE ATENCIÓN A LA DIVERSIDAD EN EL AULA ORDINARIA DEL CEIP",
+      "CEP": "CEP Mairena del Alcor",
+      "Modalidad": "Curso",
+      "Dirigido a": "Internivelar",
+      "Inicio": "18/02/2027",
+      "Fin": "04/03/2027",
+      "Estado": "Abierto plazo solicitudes",
+      "URL": "https://secretariavirtual.juntadeandalucia.es/secretariavirtual/consultaCEP/actividad/274130AD005/",
+      "Lugar": "Villa del Conocimiento y las Artes de Mairena del Alcor",
+      "Inicio inscripción": "23/12/2026",
+      "Fin inscripción": "11/02/2027",
+      "Horas": "9"
     },
     {
       "Código": "274130ARD003",
